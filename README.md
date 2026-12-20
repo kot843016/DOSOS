@@ -43,3 +43,13 @@ See the `LICENSE` file for details.
 ## Author
 
 kot843016
+
+## Spheres of use
+
+- just because
+- for use on older PCs with x86-32 processors
+- to create a competitor to biosos228
+- so that I’d realize it’s crap
+- as embedded operating systems
+- that seems to be all
+- я задолбался быть англичанином и писать комментарии 
