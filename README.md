@@ -18,7 +18,7 @@ The project aims to create a lightweight, independent operating system with a DO
 ## Project Status
 
 **Version:** 0.6  
-**Status:** Experimental / Early Development
+**Status:**  Beta
 
 DOSOS is actively developed. Features and interfaces may change.
 
