@@ -42,4 +42,4 @@ See the `LICENSE` file for details.
 
 ## Author
 
-Created as an independent operating system development project.
+kot843016
