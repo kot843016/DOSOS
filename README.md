@@ -6,12 +6,10 @@ The project aims to create a lightweight, independent operating system with a DO
 
 ## Features
 
-- 16-bit x86 real-mode architecture
-- Written in FASM assembly language
+- 16-32-bit x86 unreal-mode architecture
 - FAT12 filesystem support
 - Custom DX16 executable format
-- Command-line interface
-- Basic file operations
+- DOS interface
 - Program execution
 - System API via software interrupts
 
@@ -22,23 +20,13 @@ The project aims to create a lightweight, independent operating system with a DO
 
 DOSOS is actively developed. Features and interfaces may change.
 
-## Requirements
+## Needs
 
-- x86-compatible computer or emulator
-- FASM assembler
-- FAT12 bootable disk image
-
-## Building
-
-DOSOS is assembled using [FASM](https://flatassembler.net/).
-
-No C compiler or additional build tools are required.
+Computer with x86_32 CPU, 1.44 mb diskette or 86BOX emulator 
 
 ## License
 
 This project is licensed under the **GNU General Public License v3.0 (GPL-3.0)**.
-
-See the `LICENSE` file for details.
 
 ## Author
 
