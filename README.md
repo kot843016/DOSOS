@@ -1,9 +1,7 @@
 # DOSOS
 
 **DOSOS** is an experimental 16-bit operating system for x86 computers, written in FASM (Flat Assembler).
-
-The project aims to create a lightweight, independent operating system with a DOS-like interface, its own executable format and basic file management capabilities.
-
+.
 ## Features
 
 - 16-32-bit x86 unreal-mode architecture
@@ -16,9 +14,9 @@ The project aims to create a lightweight, independent operating system with a DO
 ## Project Status
 
 **Version:** 0.6  
-**Status:**  Beta
+**Status**   beta
 
-DOSOS is actively developed. Features and interfaces may change.
+Work on the DOSOS is moving along little by little. Features and interfaces may change.
 
 ## Needs
 
