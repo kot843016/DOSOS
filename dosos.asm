@@ -672,7 +672,7 @@ clu2lba:                                ; ax = cluster -> ax = first sector
         pop     dx
         ret
 
-; if the floppy was swapped, forget the old FAT and directory (INT 13h / AH=16h)
+; if the floppy was swapped, forget the old FAT and directory (INT 13h / AH=16h), for now, this is the only way to read another storage drive
 media_check:
         push    ax
         push    dx
