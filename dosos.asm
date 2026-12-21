@@ -5,8 +5,8 @@
 ; Repository: here / github.com/kot843016/dosos
 format binary
 
-KSECT    = 48                   ; kernel size in sectors 
-KBASE    = 0x8000               ; kernel is loaded at 0000:8000
+KSECT    = 48                   ; kernel size in sectors
+KBASE    = 0x8000               ; kernel is loaded at 0000:8000 to ram
 
 RSV      = 1 + KSECT            
 FATSEC   = 9
@@ -19,7 +19,7 @@ FATBUF   = 0x1000               ; whole FAT (up to 9 sectors)
 DIRBUF   = 0x3000               ; current directory (up to 14 sectors)
 SECBUF   = 0x5000               ; one sector for TYPE
 PROGSEG  = 0x2000               ; programs run in segment 2000h (phys 0x20000)
-PROGMAX  = 0xFE00               ; max program size (127 sectors)
+PROGMAX  = 0xFE00               ; max program size (127 sectors), supporting 
 PROGARG  = 0xFF00               ; command line arguments inside the program segment
 PROGSP   = 0xFEFE               ; initial stack of a program
 
@@ -50,7 +50,7 @@ E_DENIED   = 8
 E_EOF      = 9
 E_BADFN    = 10
 
-;  Boot sector (real mode, loaded by BIOS at 0000:7C00)
+;  Boot sector (real mode, loaded with BIOS at 0000:7C00)
 org 0x7C00
 use16
 
