@@ -2,13 +2,13 @@
 ; Architecture:x86_16-32
 ; Description:
 ; License: GNU GPL v3.0
-; Repository: https://github.com/kot843016-ai/DOSOS
+; Repository: here / github.com/kot843016/dosos
 format binary
 
 KSECT    = 48                   ; kernel size in sectors 
 KBASE    = 0x8000               ; kernel is loaded at 0000:8000
 
-RSV      = 1 + KSECT            ; reserved sectors = boot sector + kernel
+RSV      = 1 + KSECT            
 FATSEC   = 9
 ROOTSEC  = 14
 ROOTLBA  = RSV + 2*FATSEC
@@ -23,7 +23,6 @@ PROGMAX  = 0xFE00               ; max program size (127 sectors)
 PROGARG  = 0xFF00               ; command line arguments inside the program segment
 PROGSP   = 0xFEFE               ; initial stack of a program
 
-; open files of programs (file API): NHAND records of HSZ bytes
 HTAB     = 0x5200
 NHAND    = 4
 HSZ      = 544
